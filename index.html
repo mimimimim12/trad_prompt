@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>무역 AI 프롬프트</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="trad_prompt_styles.css">
+</head>
+<body>
+    <!-- 햄버거 메뉴 버튼 -->
+    <button class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- 헤더 -->
+    <div class="header" id="header">
+        <h1>🌐 글로벌 무역을 위한 AI 프롬프트 컬렉션</h1>
+        <div class="subtitle">수출입 실무부터 국제 계약까지 - 무역 전문가를 위한 AI 활용 가이드</div>
+    </div>
+
+    <!-- 네비게이션 바 -->
+    <div class="nav-bar" id="navBar">
+        <a href="index.html" class="nav-btn active">메인</a>
+        <a href="trad_prompt_ch1.html" class="nav-btn">1장</a>
+        <a href="trad_prompt_ch2.html" class="nav-btn">2장</a>
+        <a href="trad_prompt_ch3.html" class="nav-btn">3장</a>
+        <a href="trad_prompt_ch4.html" class="nav-btn">4장</a>
+        <a href="trad_prompt_ch5.html" class="nav-btn">5장</a>
+        <a href="trad_prompt_bonus.html" class="nav-btn">보너스</a>
+    </div>
+
+    <!-- 메인 컨테이너 -->
+    <div class="container" id="container">
+        <!-- 안내 -->
+        <div class="notice-box">
+            <h3>⚠️ 사용 안내</h3>
+            <ul>
+                <li>본 프롬프트 컬렉션은 무역 실무자, 수출입 담당자, 무역 컨설턴트를 위해 제작되었습니다.</li>
+                <li>각 프롬프트는 실제 무역 현장에서 발생하는 상황을 기반으로 설계되었습니다.</li>
+                <li>HS Code 분류, 관세 분석, 무역 계약서 검토, 시장 조사 등 실무에 바로 적용 가능합니다.</li>
+                <li>프롬프트는 ChatGPT, Claude, Gemini 등 주요 AI 서비스에서 활용할 수 있습니다.</li>
+            </ul>
+        </div>
+
+        <!-- 챕터 목록 -->
+        <h2 style="font-size: 32px; margin-bottom: 10px; text-align: center; color: var(--accent);">목차</h2>
+        <p style="text-align: center; color: var(--text-dim); margin-bottom: 40px;">각 장을 클릭하여 무역 전문 프롬프트를 확인하세요</p>
+
+        <div class="chapter-grid">
+            <a href="trad_prompt_ch1.html" class="chapter-card">
+                <div class="chapter-number">01</div>
+                <div class="chapter-title">1장. 무역 AI 프롬프트 기초</div>
+                <div class="chapter-desc">
+                    프롬프트 작성 기본, 무역 페르소나 설정, 서술형/지침형/함수형 프롬프트, 무역 용어 활용, 마크다운 구조화
+                </div>
+            </a>
+
+            <a href="trad_prompt_ch2.html" class="chapter-card">
+                <div class="chapter-number">02</div>
+                <div class="chapter-title">2장. 무역 실무 프롬프트 패턴</div>
+                <div class="chapter-desc">
+                    계약서 템플릿, 리스크 대안 분석, 바이어 페르소나, 수출 절차 레시피, 관세 검증, HS Code 분류, 인코텀즈 해석, FTA 활용 등 18가지 패턴
+                </div>
+            </a>
+
+            <a href="trad_prompt_ch3.html" class="chapter-card">
+                <div class="chapter-number">03</div>
+                <div class="chapter-title">3장. 무역 프롬프트 프레임워크</div>
+                <div class="chapter-desc">
+                    5W1H 수출 전략, CO-STAR 시장 진출, FOCUS 바이어 발굴, ROSES 계약 협상, RISEN 무역 분쟁 해결, BAB 수출 성공 스토리
+                </div>
+            </a>
+
+            <a href="trad_prompt_ch4.html" class="chapter-card">
+                <div class="chapter-number">04</div>
+                <div class="chapter-title">4장. 무역 AI 고급 활용 기법</div>
+                <div class="chapter-desc">
+                    다국적 관점 분석, 무역 계약 CoT 검토, APE 프롬프트 최적화, 메타 프롬프트, 신뢰도 검증, 관세-물류 개념 매핑
+                </div>
+            </a>
+
+            <a href="trad_prompt_ch5.html" class="chapter-card">
+                <div class="chapter-number">05</div>
+                <div class="chapter-title">5장. 무역 실전 프롬프트</div>
+                <div class="chapter-desc">
+                    글로벌 비즈니스 이메일, 수출입 컨설턴트, HS Code 전문가, 관세 분석가, 무역 계약 검토, FTA 활용, 시장 조사, 바이어 발굴, 무역 분쟁 해결 등
+                </div>
+            </a>
+
+            <a href="trad_prompt_bonus.html" class="chapter-card">
+                <div class="chapter-number">★</div>
+                <div class="chapter-title">보너스</div>
+                <div class="chapter-desc">
+                    무역 리스크 시나리오 분석, 글로벌 시장 트렌드 번역기, 무역 규제 모니터링, 수출 보조금 자동 검색
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <!-- 푸터 -->
+    <div class="footer">
+        <p>🌐 글로벌 무역을 위한 AI 프롬프트 컬렉션</p>
+        <p style="margin-top: 10px; font-size: 12px; opacity: 0.7;">무역 실무자를 위한 AI 활용 가이드</p>
+    </div>
+
+    <script>
+        // 네비게이션 토글 기능
+        const navToggle = document.getElementById('navToggle');
+        const navBar = document.getElementById('navBar');
+        const header = document.getElementById('header');
+        const container = document.getElementById('container');
+
+        navToggle.addEventListener('click', function() {
+            navToggle.classList.toggle('active');
+            navBar.classList.toggle('hidden');
+            header.classList.toggle('nav-hidden');
+            container.classList.toggle('nav-hidden');
+        });
+    </script>
+</body>
+</html>

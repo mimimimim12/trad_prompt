@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4장. 무역 AI 고급 활용 기법</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="trad_prompt_styles.css">
+</head>
+<body>
+    <!-- 햄버거 메뉴 버튼 -->
+    <button class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <div class="header" id="header">
+        <h1>🌐 무역 AI 프롬프트</h1>
+        <div class="subtitle">4장. 무역 AI 고급 활용 기법</div>
+    </div>
+
+    <div class="nav-bar" id="navBar">
+        <a href="index.html" class="nav-btn">메인</a>
+        <a href="trad_prompt_ch1.html" class="nav-btn">1장</a>
+        <a href="trad_prompt_ch2.html" class="nav-btn">2장</a>
+        <a href="trad_prompt_ch3.html" class="nav-btn">3장</a>
+        <a href="trad_prompt_ch4.html" class="nav-btn active">4장</a>
+        <a href="trad_prompt_ch5.html" class="nav-btn">5장</a>
+        <a href="trad_prompt_bonus.html" class="nav-btn">보너스</a>
+    </div>
+
+    <div class="container" id="container">
+        <!-- 1. 다중 관점 기법 -->
+        <section class="section">
+            <div class="section-header">
+                <h2>다중 관점: 무역 갈등 해결</h2>
+            </div>
+            <div class="prompt-card">
+                <div class="prompt-header">
+                    <span class="prompt-label">무역 갈등 다자 분석</span>
+                    <button class="copy-btn" onclick="copyPrompt(this)">
+                        <i class="fa-solid fa-copy"></i> 복사
+                    </button>
+                </div>
+                <div class="prompt-content">#입력
+[문제]= 바이어가 선적 1주일 전에 갑자기 제품 사양 변경을 요청했습니다. 변경하면 납기를 2주 연장해야 하지만, 바이어는 원래 일정을 고수하길 원합니다.
+
+#처리
+당신은 "국제 무역 분쟁 조정 전문가"입니다. 다음 관점에서 분석하세요:
+1. 우리 회사 입장 (생산, 원가, 리스크)
+2. 바이어 입장 (납기, 재고, 판매 계획)
+3. 포워더 입장 (선적 일정, 부킹)
+4. 간과된 요소 파악 (계약서 조항, 업계 관행, 대안)
+
+각 이해관계자의 우선순위와 협상 카드를 분석하고, 윈-윈 해결책을 제시하세요.
+
+#출력
+[이해관계자별 분석]
+[간과된 요소]
+[추천 해결책]
+[협상 시나리오]</div>
+            </div>
+        </section>
+
+        <!-- 2. CoT -->
+        <section class="section">
+            <div class="section-header">
+                <h2>CoT 기법: 복잡한 무역 계약 단계별 검토</h2>
+            </div>
+            <div class="prompt-card">
+                <div class="prompt-header">
+                    <span class="prompt-label">계약서 CoT 분석</span>
+                    <button class="copy-btn" onclick="copyPrompt(this)">
+                        <i class="fa-solid fa-copy"></i> 복사
+                    </button>
+                </div>
+                <div class="prompt-content">당신은 "국제 무역 계약 전문 변호사"입니다. 다음 계약 조항의 법적 리스크를 단계별로 분석하세요.
+
+계약 조항: "Seller shall deliver the goods FOB Busan. If shipment is delayed due to force majeure, Seller shall notify Buyer within 48 hours. Buyer reserves the right to cancel the order without penalty if delay exceeds 14 days."
+
+단계별 분석:
+1. Force Majeure의 정의 명확성 검토 (어떤 상황이 불가항력에 해당하는가?)
+2. 통지 의무 분석 (48시간의 합리성, 통지 방법, 증명 책임)
+3. 취소권 조항의 균형성 검토 (매도인 보호 조항 부재, 14일 기준의 적절성)
+4. 인코텀즈 FOB와 조항의 일관성 확인
+5. 법적 리스크 종합 평가 및 개선 조항 제안
+
+각 단계에서 상세한 추론 과정을 설명하고, 최종 결론을 도출하세요.</div>
+            </div>
+        </section>
+
+        <!-- 3. APE -->
+        <section class="section">
+            <div class="section-header">
+                <h2>APE: 무역 프롬프트 자동 최적화</h2>
+            </div>
+            <div class="prompt-card">
+                <div class="prompt-header">
+                    <span class="prompt-label">APE 프롬프트 개선</span>
+                    <button class="copy-btn" onclick="copyPrompt(this)">
+                        <i class="fa-solid fa-copy"></i> 복사
+                    </button>
+                </div>
+                <div class="prompt-content">#입력
+[원본 프롬프트]= "HS Code 8471.30은 어떤 품목인가요?"
+
+#처리
+당신은 "무역 프롬프트 엔지니어링 전문가"입니다. [원본 프롬프트]를 다음 지침에 따라 최적화하세요:
+1. 의도 파악: 단순 정보 확인인지, 분류 검증인지, 관세 계산 목적인지 명확히
+2. 맥락 추가: 수출입 여부, 목적국, 상품의 구체적 사양
+3. 구체성 강화: HS Code 6단위/10단위, 품목 설명, 관세율, 규제 사항 모두 요청
+4. 실무 활용도: FTA 적용 가능성, 인증 요구사항, 수입 제한 여부 포함
+5. 출력 형식: 표 형식으로 체계적 정보 제공 요청
+
+#출력
+[최적화된 프롬프트]
+[개선 포인트 설명]
+[예상 답변 품질 향상도]</div>
+            </div>
+        </section>
+
+        <!-- 4. 신뢰도 임계값 -->
+        <section class="section">
+            <div class="section-header">
+                <h2>신뢰도 임계값: AI 무역 정보 검증</h2>
+            </div>
+            <div class="prompt-card">
+                <div class="prompt-header">
+                    <span class="prompt-label">관세율 신뢰도 검증</span>
+                    <button class="copy-btn" onclick="copyPrompt(this)">
+                        <i class="fa-solid fa-copy"></i> 복사
+                    </button>
+                </div>
+                <div class="prompt-content">당신은 "관세율 분석 AI 시스템"입니다. 사용자가 HS Code와 목적국을 입력하면 관세 정보를 제공합니다. 다음 신뢰도 기준을 준수하세요:
+
+신뢰도 임계값:
+- 기본 관세율: 95% 이상 확신 시에만 제시, 미달 시 "공식 관세청 확인 필요" 표시
+- FTA 협정 세율: 90% 이상 확신 시에만 제시
+- 원산지 결정 기준: 85% 이상 확신 시 상세 설명
+- 수입 규제 정보: 80% 이상 확신 시 언급
+- 기타 정보: 모두 신뢰도 % 표시, 70% 미만은 "추가 확인 필수"
+
+모든 답변에 마지막으로 "최종 확인: [관세청 링크] 참조 필수"를 포함하세요.
+
+예시 질문: HS Code 6204.62 (면 소재 여성용 바지)를 미국에 수출할 때 관세는?</div>
+            </div>
+        </section>
+
+        <!-- 5. 개념 매핑 -->
+        <section class="section">
+            <div class="section-header">
+                <h2>개념 매핑: 물류-관세 통합 최적화</h2>
+            </div>
+            <div class="prompt-card">
+                <div class="prompt-header">
+                    <span class="prompt-label">물류 최적화 개념 매핑</span>
+                    <button class="copy-btn" onclick="copyPrompt(this)">
+                        <i class="fa-solid fa-copy"></i> 복사
+                    </button>
+                </div>
+                <div class="prompt-content">물류의 "적기 배송(Just-In-Time)" 개념을 관세 관리에 매핑하여 "적시 관세 최적화" 전략을 개발하세요.
+
+분석 요청:
+1. 핵심 개념 비교: JIT 물류와 관세 최적화의 목표 및 측정 지표
+2. 구조적 유사성: 재고 최소화 vs 관세 부담 최소화의 5가지 유사점
+3. 적용 원리: JIT의 수요 예측, 공급망 동기화 원리를 FTA 활용, 보세 제도, HS Code 최적화에 적용하는 방법
+4. 한계점: 물류와 관세의 본질적 차이, 적용 시 주의사항
+5. 통합 프레임워크: "물류-관세 통합 최적화 시스템" 설계
+
+실무자가 바로 적용할 수 있도록 체크리스트와 실행 단계를 포함하세요.
+
+답변에는 무역 및 물류 전문 용어를 자유롭게 사용하세요.</div>
+            </div>
+        </section>
+    </div>
+
+    <div class="footer">
+        <p>🌐 글로벌 무역을 위한 AI 프롬프트 컬렉션</p>
+    </div>
+
+    <div id="msg-box">프롬프트가 복사되었습니다!</div>
+
+    <script>
+        // 네비게이션 토글 기능
+        const navToggle = document.getElementById('navToggle');
+        const navBar = document.getElementById('navBar');
+        const header = document.getElementById('header');
+        const container = document.getElementById('container');
+
+        navToggle.addEventListener('click', function() {
+            navToggle.classList.toggle('active');
+            navBar.classList.toggle('hidden');
+            header.classList.toggle('nav-hidden');
+            container.classList.toggle('nav-hidden');
+        });
+
+        // 프롬프트 복사 기능
+        function copyPrompt(button) {
+            const card = button.closest('.prompt-card');
+            const content = card.querySelector('.prompt-content').textContent;
+            
+            navigator.clipboard.writeText(content).then(() => {
+                const msgBox = document.getElementById('msg-box');
+                msgBox.style.opacity = '1';
+                setTimeout(() => {
+                    msgBox.style.opacity = '0';
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>

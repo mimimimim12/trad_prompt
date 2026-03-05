@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3장. 무역 프롬프트 프레임워크</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="trad_prompt_styles.css">
+</head>
+<body>
+    <!-- 햄버거 메뉴 버튼 -->
+    <button class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <div class="header" id="header">
+        <h1>🌐 무역 AI 프롬프트</h1>
+        <div class="subtitle">3장. 무역 프롬프트 프레임워크</div>
+    </div>
+
+    <div class="nav-bar" id="navBar">
+        <a href="index.html" class="nav-btn">메인</a>
+        <a href="trad_prompt_ch1.html" class="nav-btn">1장</a>
+        <a href="trad_prompt_ch2.html" class="nav-btn">2장</a>
+        <a href="trad_prompt_ch3.html" class="nav-btn active">3장</a>
+        <a href="trad_prompt_ch4.html" class="nav-btn">4장</a>
+        <a href="trad_prompt_ch5.html" class="nav-btn">5장</a>
+        <a href="trad_prompt_bonus.html" class="nav-btn">보너스</a>
+    </div>
+
+    <div class="container" id="container">
+        <!-- 1. 5W1H -->
+        <section class="section">
+            <div class="section-header">
+                <h2>5W1H 프레임워크: 수출 전략 수립</h2>
+            </div>
+            <div class="prompt-card">
+                <div class="prompt-header">
+                    <span class="prompt-label">5W1H 수출 전략</span>
+                    <button class="copy-btn" onclick="copyPrompt(this)">
+                        <i class="fa-solid fa-copy"></i> 복사
+                    </button>
+                </div>
+                <div class="prompt-content">#입력
+[Who]= 중소 제조업체 (직원 30명)
+[What]= 친환경 포장재를 유럽 시장에 수출
+[When]= 2026년 하반기부터 본격 수출 시작
+[Where]= 독일, 프랑스, 네덜란드를 1차 타겟
+[Why]= EU의 플라스틱 규제 강화로 친환경 포장재 수요 급증
+[How]= 현지 유통사 파트너십을 통한 B2B 판매
+
+#처리
+당신은 "EU 시장 진출 전문 컨설턴트"입니다. 상단의 5W1H 정보를 바탕으로 다음을 작성하세요:
+1. 시장 진입 전략 (3가지 옵션 비교)
+2. 필수 인증 및 규제 대응 (CE 마크, REACH 등)
+3. 바이어 발굴 및 파트너십 전략
+4. 6개월 실행 로드맵
+
+#출력
+[전략 보고서]= 각 섹션별 300-500단어</div>
+            </div>
+        </section>
+
+        <!-- 2. CO-STAR -->
+        <section class="section">
+            <div class="section-header">
+                <h2>CO-STAR 프레임워크: 바이어 설득 제안서</h2>
+            </div>
+            <div class="prompt-card">
+                <div class="prompt-header">
+                    <span class="prompt-label">CO-STAR 제안서</span>
+                    <button class="copy-btn" onclick="copyPrompt(this)">
+                        <i class="fa-solid fa-copy"></i> 복사
+                    </button>
+                </div>
+                <div class="prompt-content">Context: 미국 대형 유통사가 K-뷰티 제품 소싱을 고려 중입니다. 현재 중국 공급사와 거래 중이나, 품질 이슈로 대안을 찾고 있습니다.
+
+Objective: 우리 회사를 신규 공급사로 선정하도록 설득하는 제안서를 작성하세요.
+
+Style: 전문적이고 데이터 기반의 비즈니스 문서
+
+Tone: 자신감 있으면서도 파트너십을 강조하는 협력적 톤
+
+Audience: 미국 유통사의 소싱 디렉터 (40대, 15년 경력)
+
+Response: 
+- 영문 Business Proposal 형식
+- Executive Summary, Company Profile, Product Advantages, Quality Assurance, Pricing & Terms, Next Steps 포함
+- 총 800-1000 단어
+- 품질 비교 데이터 및 인증서 리스트 포함</div>
+            </div>
+        </section>
+
+        <!-- 3. FOCUS -->
+        <section class="section">
+            <div class="section-header">
+                <h2>FOCUS 프레임워크: 바이어 발굴 캠페인</h2>
+            </div>
+            <div class="prompt-card">
+                <div class="prompt-header">
+                    <span class="prompt-label">FOCUS 바이어 발굴</span>
+                    <button class="copy-btn" onclick="copyPrompt(this)">
+                        <i class="fa-solid fa-copy"></i> 복사
+                    </button>
+                </div>
+                <div class="prompt-content">Function: 당신은 글로벌 B2B 마케팅 전문가입니다. 신규 바이어를 발굴하기 위한 LinkedIn 메시지를 작성하세요.
+
+Objective: 타겟 바이어의 답장률을 30% 이상으로 높이는 것이 목표입니다.
+
+Context: 우리 회사는 산업용 센서를 제조하며, 독일 자동차 부품 업체를 타겟으로 합니다. 가격 경쟁력과 빠른 납기가 강점입니다.
+
+Utility: LinkedIn InMail과 이메일 캠페인에 활용됩니다.
+
+Specifications:
+- 메시지 길이: 150-200단어
+- 영문 작성
+- 3가지 버전 (공식적/친근함/문제 해결 중심)
+- CTA 명확히 제시 (화상 미팅, 샘플 요청 등)
+- 각 버전마다 제목 포함</div>
+            </div>
+        </section>
+
+        <!-- 4. ROSES -->
+        <section class="section">
+            <div class="section-header">
+                <h2>ROSES 프레임워크: 계약 협상 전략</h2>
+            </div>
+            <div class="prompt-card">
+                <div class="prompt-header">
+                    <span class="prompt-label">ROSES 협상 가이드</span>
+                    <button class="copy-btn" onclick="copyPrompt(this)">
+                        <i class="fa-solid fa-copy"></i> 복사
+                    </button>
+                </div>
+                <div class="prompt-content">Role: 당신은 국제 무역 협상 전문가입니다.
+
+Objective: 미국 바이어와의 가격 협상에서 우리 목표가인 FOB $48/unit를 달성해야 합니다.
+
+Scenario:
+- 바이어 첫 제시가: $40/unit
+- 우리 희망가: $48/unit
+- 시장 평균가: $45/unit
+- 바이어 연간 예상 물량: 50,000 units
+- 경쟁사 중국 업체 제시가: $42/unit
+
+Expected Solution:
+- 협상 전략 3단계
+- 각 단계별 제시 가격 및 조건
+- 양보 vs 가치 강조 밸런스
+- 최종 합의 시나리오
+
+Steps:
+1. 현재 상황 분석 (BATNA, ZOPA 파악)
+2. 가치 제안 준비 (품질, 납기, A/S, 인증)
+3. 1차 협상: 품질 차별화 강조하며 $47 제시
+4. 2차 협상: 물량 증가 시 단계별 할인 제안 ($47→$46→$45)
+5. 최종 협상: 장기 계약 조건으로 $46 합의
+6. 계약서 작성 및 후속 조치
+
+#출력
+[협상 스크립트]= 각 단계별 대화 예시 (영문)
+[체크리스트]= 협상 전 준비 사항</div>
+            </div>
+        </section>
+
+        <!-- 5. RISEN -->
+        <section class="section">
+            <div class="section-header">
+                <h2>RISEN 프레임워크: 무역 분쟁 해결</h2>
+            </div>
+            <div class="prompt-card">
+                <div class="prompt-header">
+                    <span class="prompt-label">RISEN 분쟁 해결</span>
+                    <button class="copy-btn" onclick="copyPrompt(this)">
+                        <i class="fa-solid fa-copy"></i> 복사
+                    </button>
+                </div>
+                <div class="prompt-content">Role: 당신은 국제 무역 분쟁 조정 전문가입니다.
+
+Instructions: 다음 무역 분쟁에 대한 해결 방안을 제시하세요.
+
+Steps:
+1. 분쟁 상황 분석: 바이어가 수령한 화물의 품질이 계약서 스펙과 다르다고 클레임을 제기했습니다. 바이어는 30% 가격 할인 또는 전액 환불을 요구합니다.
+2. 증거 수집: 우리 측 품질 검사 성적서, 선적 전 검사 보고서, 바이어 측 클레임 사진 및 검사 보고서 확보
+3. 법적 근거 검토: 계약서상 품질 기준 조항, 검사 및 클레임 제기 기한, 준거법 확인
+4. 협상 시나리오 구성: 부분 할인, 재선적, 차기 물량 보상 등 다양한 옵션 준비
+5. 커뮤니케이션 전략: 바이어와의 관계 유지를 고려한 메시지 작성
+
+Expectations: 법적 리스크를 최소화하면서 바이어 관계를 유지하고, 손실을 10% 이내로 제한하는 것이 목표입니다.
+
+Narrowing: ICC 국제상업회의소 규칙, 계약서상 준거법(뉴욕주법), 중재 조항을 고려하여 실현 가능한 해결안을 도출하세요.
+
+#출력
+[분쟁 분석]
+[추천 해결안]= 3가지 시나리오 (Best/Moderate/Worst Case)
+[협상 스크립트]= 이메일 초안 (영문)</div>
+            </div>
+        </section>
+
+        <!-- 6. BAB -->
+        <section class="section">
+            <div class="section-header">
+                <h2>BAB 프레임워크: 수출 성공 스토리</h2>
+            </div>
+            <div class="prompt-card">
+                <div class="prompt-header">
+                    <span class="prompt-label">BAB 수출 성공 사례</span>
+                    <button class="copy-btn" onclick="copyPrompt(this)">
+                        <i class="fa-solid fa-copy"></i> 복사
+                    </button>
+                </div>
+                <div class="prompt-content">Before: 우리 회사는 국내 시장에만 의존하여 매출이 정체되었고, 영업이익률은 5%에 불과했습니다. 해외 바이어 네트워크도 전무했고, 수출 경험이 있는 직원도 없었습니다.
+
+After: 3년 후, 수출이 전체 매출의 60%를 차지하게 되었고, 영업이익률은 18%로 증가했습니다. 미국, EU, 동남아 3개 지역에 안정적인 바이어 네트워크를 구축했으며, 한-미 FTA 활용으로 가격 경쟁력을 확보했습니다.
+
+Bridge: 
+당신은 "무역 성공 컨설턴트"입니다. Before에서 After로의 변화를 만든 구체적인 전략과 실행 과정을 스토리텔링으로 작성하세요. 다음을 포함하세요:
+1. 수출 시장 조사 및 타겟 선정 과정
+2. 바이어 발굴 방법 (무역전시회, B2B 플랫폼, KOTRA 활용)
+3. 첫 계약 체결 스토리와 어려움 극복 과정
+4. 품질 관리 및 클레임 처리 경험
+5. FTA 원산지 관리 시스템 구축
+6. 수출 전담 팀 구성 및 역량 강화
+
+실제 중소기업 사례처럼 생생하게 작성하세요.</div>
+            </div>
+        </section>
+    </div>
+
+    <div class="footer">
+        <p>🌐 글로벌 무역을 위한 AI 프롬프트 컬렉션</p>
+    </div>
+
+    <div id="msg-box">프롬프트가 복사되었습니다!</div>
+
+    <script>
+        // 네비게이션 토글 기능
+        const navToggle = document.getElementById('navToggle');
+        const navBar = document.getElementById('navBar');
+        const header = document.getElementById('header');
+        const container = document.getElementById('container');
+
+        navToggle.addEventListener('click', function() {
+            navToggle.classList.toggle('active');
+            navBar.classList.toggle('hidden');
+            header.classList.toggle('nav-hidden');
+            container.classList.toggle('nav-hidden');
+        });
+
+        // 프롬프트 복사 기능
+        function copyPrompt(button) {
+            const card = button.closest('.prompt-card');
+            const content = card.querySelector('.prompt-content').textContent;
+            
+            navigator.clipboard.writeText(content).then(() => {
+                const msgBox = document.getElementById('msg-box');
+                msgBox.style.opacity = '1';
+                setTimeout(() => {
+                    msgBox.style.opacity = '0';
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>
